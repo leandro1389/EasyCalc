@@ -1,0 +1,2 @@
+# EasyCalc
+Calculo simples
